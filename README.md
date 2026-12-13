@@ -1,3 +1,20 @@
+# CP 390 Final Project
+# Scott Byers
+# Github accounts used: 
+sutherlandb2 + 2bdnalrehtus
+
+## Instructions
+1. Download or clone the repository.
+2. Open index.html in a web browser.
+3. Use the links to move between the Home, About and Contact pages.
+
+## Release v1.0
+- Expanded the About page
+- Added a note to the Contact page
+- Revised the homepage introduction and resolved a merge conflict
+- Demonstrated stash and revert
+- Applied a small hotfix
+
 # Student Study Hub
 
 **Project topic:** Student Study Hub (same topic for every team)  
